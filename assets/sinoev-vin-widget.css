@@ -1,0 +1,191 @@
+.sinoev-vin-widget {
+  --sv-bg: #ffffff;
+  --sv-panel: #f7f6f8;
+  --sv-ink: #211f25;
+  --sv-muted: #5b5961;
+  --sv-line: #dedde2;
+  --sv-primary: #7733b2;
+  --sv-primary-hover: #602194;
+  --sv-ok: #16794c;
+  --sv-warn: #8c5a00;
+  --sv-warn-bg: #fdf5e4;
+  box-sizing: border-box;
+  max-width: 640px;
+  padding: 18px;
+  border: 1px solid var(--sv-line);
+  border-radius: 12px;
+  background: var(--sv-bg);
+  color: var(--sv-ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.sinoev-vin-widget.sinoev-vin-theme-dark {
+  --sv-bg: #100e1b;
+  --sv-panel: #1f1a33;
+  --sv-ink: #f6f5fa;
+  --sv-muted: #b9b3c8;
+  --sv-line: #342c4f;
+  --sv-warn-bg: #352915;
+}
+
+.sinoev-vin-widget *,
+.sinoev-vin-widget *::before,
+.sinoev-vin-widget *::after {
+  box-sizing: border-box;
+}
+
+.sinoev-vin-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sinoev-vin-title {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.sinoev-vin-lang {
+  border: 1px solid var(--sv-line);
+  border-radius: 6px;
+  background: var(--sv-panel);
+  color: var(--sv-ink);
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sinoev-vin-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.sinoev-vin-input {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid var(--sv-line);
+  border-radius: 8px;
+  background: var(--sv-panel);
+  color: var(--sv-ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.sinoev-vin-btn,
+.sinoev-vin-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--sv-primary);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sinoev-vin-btn:hover:not(:disabled),
+.sinoev-vin-cta:hover {
+  background: var(--sv-primary-hover);
+  color: #ffffff;
+}
+
+.sinoev-vin-cta {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.sinoev-vin-output {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sinoev-vin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 8px;
+}
+
+.sinoev-vin-cell {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--sv-panel);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sinoev-vin-cell-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--sv-muted);
+}
+
+.sinoev-vin-cell-val {
+  font-size: 13px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.sinoev-vin-cell-val.is-ok {
+  color: var(--sv-ok);
+}
+
+.sinoev-vin-cell-val.is-warn {
+  color: var(--sv-warn);
+}
+
+.sinoev-vin-note {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--sv-warn-bg);
+  font-size: 12.5px;
+}
+
+.sinoev-vin-fix {
+  border: 1px solid var(--sv-primary);
+  background: rgba(119, 51, 178, 0.1);
+  color: var(--sv-ink);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: start;
+}
+
+.sinoev-vin-credit {
+  margin-top: 10px;
+  text-align: end;
+  font-size: 11px;
+  color: var(--sv-muted);
+}
+
+.sinoev-vin-credit a {
+  color: var(--sv-muted);
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .sinoev-vin-form {
+    grid-template-columns: 1fr;
+  }
+}

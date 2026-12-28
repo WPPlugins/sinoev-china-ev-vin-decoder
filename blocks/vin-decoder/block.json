@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "sinoev/vin-decoder",
+  "version": "1.0.0",
+  "title": "SinoEV VIN Decoder",
+  "category": "widgets",
+  "icon": "car",
+  "description": "Embed a free 17-character China EV and auto VIN decoder with offline WMI check and live factory lookup.",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"]
+  },
+  "attributes": {
+    "lang": {
+      "type": "string",
+      "default": "auto"
+    },
+    "theme": {
+      "type": "string",
+      "default": "light"
+    }
+  },
+  "textdomain": "sinoev-china-ev-vin-decoder",
+  "editorScript": "file:./index.js"
+}
